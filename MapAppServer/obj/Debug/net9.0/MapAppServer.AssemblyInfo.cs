@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MapAppServer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4642437c740628c85c332d8de4c2166db78fb6b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MapAppServer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MapAppServer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
